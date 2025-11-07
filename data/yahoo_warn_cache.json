@@ -1,0 +1,357 @@
+{
+    "fetched_at": "2025-09-30T08:34:08+00:00",
+    "source": "yahoo",
+    "url": "https:\/\/typhoon.yahoo.co.jp\/weather\/jp\/warn\/",
+    "warnings": [
+        {
+            "region": "北海道",
+            "area": "道北",
+            "has_warning": true,
+            "display": "雷注意報",
+            "status_text_raw": "注意報"
+        },
+        {
+            "region": "北海道",
+            "area": "道東",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "北海道",
+            "area": "道央",
+            "has_warning": true,
+            "display": "雷注意報",
+            "status_text_raw": "注意報"
+        },
+        {
+            "region": "北海道",
+            "area": "道南",
+            "has_warning": true,
+            "display": "雷注意報",
+            "status_text_raw": "注意報"
+        },
+        {
+            "region": "東北",
+            "area": "青森",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "東北",
+            "area": "岩手",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "東北",
+            "area": "宮城",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "東北",
+            "area": "秋田",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "東北",
+            "area": "山形",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "東北",
+            "area": "福島",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "関東",
+            "area": "東京",
+            "has_warning": true,
+            "display": "雷注意報",
+            "status_text_raw": "注意報"
+        },
+        {
+            "region": "関東",
+            "area": "神奈川",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "関東",
+            "area": "埼玉",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "関東",
+            "area": "千葉",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "関東",
+            "area": "茨城",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "関東",
+            "area": "栃木",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "関東",
+            "area": "群馬",
+            "has_warning": true,
+            "display": "濃霧注意報",
+            "status_text_raw": "注意報"
+        },
+        {
+            "region": "関東",
+            "area": "山梨",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "信越",
+            "area": "新潟",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "信越",
+            "area": "長野",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "北陸",
+            "area": "富山",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "北陸",
+            "area": "石川",
+            "has_warning": true,
+            "display": "雷注意報",
+            "status_text_raw": "注意報"
+        },
+        {
+            "region": "北陸",
+            "area": "福井",
+            "has_warning": true,
+            "display": "雷注意報",
+            "status_text_raw": "注意報"
+        },
+        {
+            "region": "東海",
+            "area": "愛知",
+            "has_warning": true,
+            "display": "雷注意報",
+            "status_text_raw": "注意報"
+        },
+        {
+            "region": "東海",
+            "area": "岐阜",
+            "has_warning": true,
+            "display": "雷注意報",
+            "status_text_raw": "注意報"
+        },
+        {
+            "region": "東海",
+            "area": "静岡",
+            "has_warning": true,
+            "display": "雷注意報",
+            "status_text_raw": "注意報"
+        },
+        {
+            "region": "東海",
+            "area": "三重",
+            "has_warning": true,
+            "display": "雷注意報",
+            "status_text_raw": "注意報"
+        },
+        {
+            "region": "近畿",
+            "area": "大阪",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "近畿",
+            "area": "兵庫",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "近畿",
+            "area": "京都",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "近畿",
+            "area": "滋賀",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "近畿",
+            "area": "奈良",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "近畿",
+            "area": "和歌山",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "中国",
+            "area": "鳥取",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "中国",
+            "area": "島根",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "中国",
+            "area": "岡山",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "中国",
+            "area": "広島",
+            "has_warning": true,
+            "display": "乾燥注意報",
+            "status_text_raw": "注意報"
+        },
+        {
+            "region": "中国",
+            "area": "山口",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "四国",
+            "area": "徳島",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "四国",
+            "area": "香川",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "四国",
+            "area": "愛媛",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "四国",
+            "area": "高知",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "九州",
+            "area": "福岡",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "九州",
+            "area": "佐賀",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "九州",
+            "area": "長崎",
+            "has_warning": true,
+            "display": "雷注意報",
+            "status_text_raw": "注意報"
+        },
+        {
+            "region": "九州",
+            "area": "熊本",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "九州",
+            "area": "大分",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "九州",
+            "area": "宮崎",
+            "has_warning": false,
+            "display": "発表なし",
+            "status_text_raw": "発表なし"
+        },
+        {
+            "region": "九州",
+            "area": "鹿児島",
+            "has_warning": true,
+            "display": "雷注意報",
+            "status_text_raw": "注意報"
+        },
+        {
+            "region": "沖縄",
+            "area": "沖縄",
+            "has_warning": true,
+            "display": "雷注意報",
+            "status_text_raw": "注意報"
+        }
+    ]
+}

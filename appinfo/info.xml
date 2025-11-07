@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<info>
+  <id>earthquake_notify</id>
+  <name>地震情報管理</name>
+  <summary>地震情報の送信、各ユーザの安全状態や統計を表示</summary>
+  <description>地震情報の送信、各ユーザの安全状態や統計を表示</description>
+  <licence>AGPL</licence>
+  <version>0.1.1</version>
+  <namespace>EarthquakeNotify</namespace>
+  <dependencies>
+    <nextcloud min-version="31" />
+  </dependencies>
+  <author>Kohaku</author>
+  <default_enable>yes</default_enable>
+  <navigations>
+    <navigation>
+      <name>地震情報</name>
+      <route>earthquake_notify.page.adminDashboard</route>
+      <icon>earthquake.svg</icon>
+      <order>20</order>
+    </navigation>
+  </navigations>
+  <commands>
+    <command>OCA\EarthquakeNotify\Command\WatchCommand</command>
+  </commands>
+  <settings>
+    <admin>OCA\EarthquakeNotify\Settings\AdminSettings</admin>
+    <admin-section>OCA\EarthquakeNotify\Settings\AdminSection</admin-section>
+  </settings>
+</info>
