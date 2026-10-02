@@ -959,6 +959,22 @@ class ApiController extends Controller {
         }
     }
     /**
+     * Alias for sendEarthquakeNotification(), exposed as POST /api/notify.
+     *
+     * Nextcloud resolves a route's controller and action *only* from the route
+     * `name` (see RouteConfig::processRoute: it splits the name on '#' and ignores
+     * the 'controller'/'action' keys), so a route named `api#notify` requires a
+     * real `notify()` method on ApiController. Without this alias the route threw
+     * on dispatch.
+     *
+     * @NoAdminRequired
+     * @NoCSRFRequired
+     */
+    public function notify(?array $data = null) {
+        return $this->sendEarthquakeNotification($data);
+    }
+
+    /**
      * @NoAdminRequired
      * @NoCSRFRequired
      *

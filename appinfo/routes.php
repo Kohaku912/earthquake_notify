@@ -55,14 +55,14 @@ return [
       'name' => 'api#notify',
       'url' => '/api/notify',
       'verb' => 'POST',
-      'controller' => 'EarthquakeController',
+      'controller' => 'ApiController',
       'action' => 'sendEarthquakeNotification',
     ],
     [
       'name' => 'api#sendTrainingNotification',
       'url' => '/api/training',
       'verb' => 'POST',
-      'controller' => 'EarthquakeController',
+      'controller' => 'ApiController',
       'action' => 'sendTrainingNotification',
     ],
     [
@@ -83,8 +83,8 @@ return [
       'name' => 'warnings#getYahooWarnings', 
       'url' => '/api/getYahooWarnings', 
       'verb' => 'GET', 
-      'class' => 'WarningsController', 
-      'method' => 'getYahooWarnings'
+      'controller' => 'WarningsController', 
+      'action' => 'getYahooWarnings'
     ],
   ]
 ];
