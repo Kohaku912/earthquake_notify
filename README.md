@@ -193,4 +193,4 @@ CI に組み込む場合は終了コード（`0` = 正常、`1` = 解決でき�
 
 AGPL-3.0 — `appinfo/info.xml` の `<licence>AGPL</licence>` に準拠します。
 
-作者: Kohaku
+作者: Kohaku912
